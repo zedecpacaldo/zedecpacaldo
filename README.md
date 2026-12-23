@@ -1,15 +1,36 @@
-# 💫 About Me:
-🔭 I'm currently working on mobile and web development with geographic information systems and nosql databases.<br>👥 I'm looking to collaborate on react and SQL-based projects to improve my skill in those fields.<br>🤝 I'm looking for help in gathering connections, certifications, and widening my skillset with project-based learning.<br>🌱 I'm currently learning more about iOS Development since it is in my career goal to become an iOS Developer.<br>💬 Ask me about the office and modern family please I need a sequel!<br>⚡ Fun fact: I am a picky eater but im too lazy to explain to people so I just say I'm allergic. Not-so-fun fact about me is I've had more near-death experiences than fingers I can count.
+# Hi, I'm Zedec 👋
 
+**AI-forward Software Engineer** building production web apps with TypeScript, Angular, and agentic development workflows.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/facebook.com/zedec.pacaldo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/zedecpacaldo) 
+I'm a Software Engineer, formerly employed full-time at **Freelancer.com** on the UI Engineering team, where I built frontend and full-stack features for a global online marketplace—from shared design-system components to database schemas and APIs. I graduated from the University of the Philippines Diliman with a BS in Computer Science, *Magna Cum Laude*.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=zedecpacaldo&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=zedecpacaldo&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=zedecpacaldo&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+## Selected engineering work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Messaging and inbox redesign:** Led front-end delivery of a full redesign across desktop, mobile, and the always-on chat widget. Built the thread list, side panel, media previews, upload progress, and a dedicated dark theme in Angular, TypeScript, and SCSS.
+- **Design systems and theming:** Contributed to the shared component library used across multiple product brands, adding form inputs, a draggable mobile bottom drawer, keyboard-driven modal search, and design-token updates. Also fixed contrast, logo, and color-token issues to make 15+ pages and shared components dark-mode ready.
+- **Full-stack delivery:** Delivered an admin-managed content feature end to end: database table, data layer, validated public API endpoint, admin pages, and front-end integration, enabling support staff to update live site content without a code deploy. Also extended service schemas (Thrift, Protobuf) for asynchronous AI media features.
+- **Engineering quality and AI tooling:** Migrated an end-to-end test suite, added UI test utilities, introduced a lint rule that enforces design tokens, and created an AI code-review agent based on the team's review standards. Separately, led a Figma-to-component converter that won 1st place in a company hackathon.
+
+I use agentic development workflows across my engineering work and personal projects to move faster from design to production, automate repetitive engineering work, and build review and developer tooling.
+
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [TransiTrack](https://github.com/zedecpacaldo/transitrack) | Undergraduate thesis: a real-time GIS tracking dashboard for UP Diliman campus jeepneys, showing live positions, routes, passenger counts, and pick-up/drop-off heatmaps | Flutter, Firebase (Cloud Firestore), Mapbox |
+| [IsKainan](https://github.com/zedecpacaldo/IsKainan-Campus-Food-Recommender-App) | Campus food recommender app for UP Diliman, built as a Software Engineering course project | Flutter, Dart, Firebase, Google Maps |
+| [VaccUna](https://github.com/zedecpacaldo/Vaccuna-Vaccine-Distribution-Platform) | COVID-19 vaccine distribution platform that maps vaccination sites. Winner of the Stanford IT Learning program's Software Solutions competition | Django, Python, Google Maps |
+
+## Tech stack
+
+- **Languages:** TypeScript, JavaScript, Python, Dart, SQL, HTML, CSS/SCSS
+- **Frontend:** Angular, React, Next.js, Flutter, server-side rendering (SSR/hydration)
+- **Backend & data:** Django, Firebase (Firestore, Cloud Functions, Auth, Hosting), PostgreSQL, MySQL, REST APIs, Thrift, Protobuf
+- **Practices:** design systems and design tokens, accessibility, responsive and mobile web, dark mode/theming, end-to-end and UI testing, code review
+- **AI & workflows:** agentic development workflows, AI-assisted development, AI code-review tooling, workflow automation
+- **Tools:** Git, Jenkins, Figma, Google Maps, Mapbox, Linux
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/zedecpacaldo](https://www.linkedin.com/in/zedecpacaldo/)
+- Email: [zedec.pacaldo@gmail.com](mailto:zedec.pacaldo@gmail.com)
