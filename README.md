@@ -1,8 +1,8 @@
 # Hi, I'm Zedec 👋
 
-**AI-forward Software Engineer** building production web apps with TypeScript, Angular, and agentic development workflows.
+**AI-Native Software Engineer** building production web apps with TypeScript, Angular, and agentic development workflows.
 
-I'm a Software Engineer, formerly employed full-time at **Freelancer.com** on the UI Engineering team, where I built frontend and full-stack features for a global online marketplace—from shared design-system components to database schemas and APIs. I graduated from the University of the Philippines Diliman with a BS in Computer Science, *Magna Cum Laude*.
+I'm a Software Engineer, employed full-time at **Freelancer.com** on the UI Engineering team, where I build frontend and full-stack features for a global online marketplace—from shared design-system components to database schemas and APIs. I graduated from the University of the Philippines Diliman with a BS in Computer Science, *Magna Cum Laude*.
 
 ## Selected engineering work
 
@@ -17,7 +17,7 @@ I use agentic development workflows across my engineering work and personal proj
 
 | Project | What it is | Stack |
 |---|---|---|
-| [takits](https://github.com/zedecpacaldo/takits) | Invite-only event RSVP platform with an admin dashboard, branded confirmation emails, SMS, and scheduled reminders. Built with a spec → plan → agent implementation workflow | Next.js, TypeScript, Firebase |
+| [Takits](https://github.com/zedecpacaldo/takits) | Invite-only event RSVP platform built for and used by a real couple for their wedding (public repo uses demo data), with an admin dashboard, branded confirmation emails, SMS, and scheduled reminders. Built with a spec → plan → agent implementation workflow | Next.js, TypeScript, Firebase |
 | [TransiTrack](https://github.com/zedecpacaldo/transitrack) | Undergraduate thesis: a real-time GIS tracking dashboard for UP Diliman campus jeepneys, showing live positions, routes, passenger counts, and pick-up/drop-off heatmaps | Flutter, Firebase (Cloud Firestore), Mapbox |
 | [IsKainan](https://github.com/zedecpacaldo/iskainan) | Campus food recommender app for UP Diliman, built as a Software Engineering course project | Flutter, Dart, Firebase, Google Maps |
 | [VaccUna](https://github.com/zedecpacaldo/Vaccuna-Vaccine-Distribution-Platform) | COVID-19 vaccine distribution platform that maps vaccination sites. Winner of the Stanford IT Learning program's Software Solutions competition | Django, Python, Google Maps |
